@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+body { margin:0; font-family: Arial, sans-serif; }
+
+/* LOGIN */
+.login-page{
+  display:flex; justify-content:center; align-items:center;
+  height:100vh; background:linear-gradient(135deg,#f3e5f5,#ffe4ec);
+}
+.login-container{
+  background:white; padding:35px; width:320px;
+  border-radius:15px; text-align:center;
+  box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+.input-group{margin:12px 0;}
+.input-group input{width:100%;padding:10px;border-radius:8px;border:1px solid #ccc;}
+.btn-group button{
+  background:#ff8fb1;border:none;padding:8px 18px;margin:5px;
+  color:white;border-radius:6px;cursor:pointer;
+}
+#msg{color:#d81b60}
+
+/* HEADER */
+.topnav{
+  background:#cdb4ff;padding:10px 20px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.topnav nav button{
+  background:#ffafcc;border:none;padding:6px 12px;
+  border-radius:6px;color:white;margin:0 4px;cursor:pointer;
+}
+
+/* SECTIONS */
+.page{display:none;padding:25px;text-align:center;}
+.home-section{
+  background:url("https://www.transparenttextures.com/patterns/paper-fibers.png");
+  background-color:#fffaf3;
+}
+.dates-section{background:#e0f7fa;}
+.memories-section{background:#fff3e0;}
+.scrapbook-section{background:#f3e5f5;}
+
+/* TITLE */
+.handwritten-title{
+  font-family:'Pacifico',cursive;
+  font-size:48px;color:#7b2cbf;
+  text-shadow:2px 2px #ffd6e8;
+}
+
+/* MUSIC BUTTON */
+.music-btn{
+  background:#ffafcc;border:none;padding:6px 14px;
+  border-radius:20px;color:white;cursor:pointer;
+}
+
+/* COLLAGE */
+.collage{margin-top:15px;overflow:hidden;padding:15px;}
+.collage-track{
+  display:flex;gap:15px;
+  animation:slide 25s linear infinite;
+}
+.collage:hover .collage-track{animation-play-state:paused;}
+
+@keyframes slide{
+  from{transform:translateX(0);}
+  to{transform:translateX(-50%);}
+}
+
+.collage-item{
+  position:relative;min-width:180px;height:180px;
+  background:white;padding:10px 10px 25px 10px;
+  border-radius:6px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.25);
+  transform:rotate(var(--angle));
+  transition:transform 0.3s;
+}
+.collage-item:hover{transform:scale(1.05) rotate(0deg);}
+.collage-item img{
+  width:100%;height:100%;object-fit:cover;border-radius:8px;
+}
+
+/* DOODLE */
+.collage-doodle{
+  position:absolute;font-size:24px;top:-8px;left:-5px;
+}
+
+/* POLAROID TAPE */
+.polaroid-tape{
+  position:absolute;top:-8px;left:50%;
+  width:40px;height:12px;background:#ffe4b5;
+  transform:translateX(-50%) rotate(-3deg);
+  border-radius:3px;opacity:0.8;
+}
+
+/* SCRAPBOOK GRID */
+.scrapbook-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:15px;margin-top:20px;
+}
+
+.memory-card{
+  position:relative;background:white;
+  padding:10px 10px 25px 10px;border-radius:6px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.25);
+  transform:rotate(var(--angle));
+}
+.memory-card img{width:100%;border-radius:8px;}
+.polaroid-caption{
+  font-family:'Pacifico',cursive;font-size:14px;color:#555;margin-top:6px;
+}

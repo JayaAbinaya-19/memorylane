@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MemoryLane</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topnav">
+  <h2>📸 MemoryLane</h2>
+  <nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('dates')">Important Dates</button>
+    <button onclick="showSection('memories')">Add Memories</button>
+    <button onclick="showSection('scrapbook')">Scrapbook</button>
+    <button onclick="logout()">Logout</button>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="page home-section">
+  <h1 class="handwritten-title">MemoryLane</h1>
+  <p>Your family’s living scrapbook</p>
+
+  <button class="music-btn" onclick="toggleMusic()">🎵 Music Box</button>
+  <audio id="music" loop>
+    <source src="musicbox.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="collage">
+    <div class="collage-track" id="homeCollage"></div>
+  </div>
+</section>
+
+<!-- IMPORTANT DATES -->
+<section id="dates" class="page dates-section">
+  <h3>📅 Important Dates</h3>
+  <input type="text" id="eventName" placeholder="Event name">
+  <input type="date" id="eventDate">
+  <button onclick="addReminder()">Add</button>
+  <ul id="reminderList"></ul>
+</section>
+
+<!-- ADD MEMORIES -->
+<section id="memories" class="page memories-section">
+  <h3>✨ Add a Memory</h3>
+  <input type="file" id="imageInput">
+  <input type="text" id="caption" placeholder="Write memory caption">
+
+  <select id="doodle">
+    <option>❤️</option><option>🌸</option><option>⭐</option>
+    <option>🎂</option><option>🎉</option><option>🦋</option>
+    <option>🌈</option><option>☀️</option><option>🍀</option>
+    <option>💫</option><option>📌</option><option>🧸</option>
+  </select>
+
+  <button onclick="addMemory()">Upload Memory</button>
+</section>
+
+<!-- SCRAPBOOK -->
+<section id="scrapbook" class="page scrapbook-section">
+  <h3>📖 My Scrapbook</h3>
+  <div class="scrapbook-grid" id="scrapbookGrid"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
